@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience premium Malawian hospitality at CAMP WISDOM. Lilongwe's finest bar, garden lounge, and secure camping destination along Bunda Road.">
+    <meta name="keywords" content="Camp Wisdom, Lilongwe Bar, Malawi Camping, Bunda Road, Tourist Malawi, Premium Bar Lilongwe">
+    <meta property="og:title" content="CAMP WISDOM | Authentic Malawian Hospitality">
+    <meta property="og:description" content="Discover the perfect blend of vibrant social spaces and tranquil retreats in the heart of Lilongwe.">
+    <meta property="og:image" content="images/1.jpg">
+    <title>CAMP WISDOM | Authentic Malawian Hospitality</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">
+            <img src="logo.png" alt="CAMP WISDOM">
+        </a>
+        <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="https://wa.me/265999966258" class="nav-cta" target="_blank">Book </a></li>
+        </ul>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="gallery-wrapper" style="width: 90%; max-width: 900px; margin-top: 12rem;">
+                <div class="gallery-grid" id="hero-wisdom-grid">
+                    <!-- Dynamically populated -->
+                </div>
+                <button class="slider-btn hero-wisdom-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn hero-wisdom-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <p id="business-slogan" style="margin-top: 2rem;"></p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="about-img" data-reveal>
+                <img src="1.jpg" alt="Camp Wisdom Grounds">
+            </div>
+            <div class="about-text-content" data-reveal>
+                <span class="section-subtitle">Our Story</span>
+                <h2 id="about-title" style="text-align: left; margin-bottom: 2rem;">Authentic Malawian Hospitality</h2>
+                <p id="about-text"></p>
+                <a href="https://wa.me/265999966258" class="cta-btn" target="_blank" style="background: var(--primary); color: white;">Book Now</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <span class="section-subtitle">What We Offer</span>
+            <h2 class="section-title" data-reveal>Premium Services</h2>
+            <div class="grid-container" id="services-grid">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section id="why" style="background: var(--off-white);">
+            <span class="section-subtitle">The Difference</span>
+            <h2 class="section-title" data-reveal>Why Choose Us</h2>
+            <div class="grid-container" id="why-grid">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <!-- Amenities -->
+        <section id="amenities">
+            <span class="section-subtitle">Comforts</span>
+            <h2 class="section-title" data-reveal>Guest Amenities</h2>
+            <div class="grid-container" id="amenities-grid">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu">
+            <span class="section-subtitle">Delicious Selection</span>
+            <h2 class="section-title" data-reveal>Our Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-reveal>
+                    <img src="menu1.jpg" alt="Menu Page 1">
+                </div>
+                <div class="menu-item" data-reveal>
+                    <img src="menu2.jpg" alt="Menu Page 2">
+                </div>
+            </div>
+        </section>
+
+        <!-- Culinaria Section -->
+        <section id="culinaria" style="background: var(--off-white);">
+            <span class="section-subtitle">Fine Dining</span>
+            <h2 class="section-title" data-reveal>Culinaria Experience</h2>
+            <div class="gallery-wrapper">
+                <div class="gallery-slider" id="culinaria-slider">
+                    <!-- Dynamically populated -->
+                </div>
+                <button class="slider-btn culinaria-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn culinaria-next"><i class="fas fa-chevron-right"></i></button>
+                <div class="slider-content" style="text-align: center; margin-top: 2rem;">
+                    <h3 id="culinaria-title" style="margin-bottom: 0.5rem;"></h3>
+                    <p id="culinaria-desc" style="color: var(--text-muted);"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery">
+            <span class="section-subtitle">Visual Journey</span>
+            <h2 class="section-title" data-reveal>Our Gallery</h2>
+            <div class="gallery-wrapper">
+                <div class="gallery-grid" id="gallery-grid">
+                    <!-- Dynamically populated -->
+                </div>
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials">
+            <span class="section-subtitle">Guest Experiences</span>
+            <h2 class="section-title" data-reveal>Voices of Wisdom</h2>
+            <div class="testimonial-grid" id="testimonial-grid">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message-us" style="background: var(--primary); padding: 6rem 10%;">
+            <div data-reveal style="max-width: 800px; margin: 0 auto; text-align: center; color: var(--white);">
+                <span class="section-subtitle" style="color: var(--accent);">Get In Touch</span>
+                <h2 style="color: var(--white); margin-bottom: 1rem;">Send Us a Message</h2>
+                <p style="opacity: 0.9; margin-bottom: 3rem;">Have a question or want to make a special request? Send us a message directly </p>
+                
+                <form id="whatsapp-form" class="message-form" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; text-align: left;">
+                    <div class="form-group">
+                        <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px;">Full Name</label>
+                        <input type="text" id="form-name" placeholder="Enter your name" required style="width: 100%; padding: 1rem; border-radius: 4px; border: none; outline: none;">
+                    </div>
+                    <div class="form-group">
+                        <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px;">Service Interest</label>
+                        <select id="form-service" style="width: 100%; padding: 1rem; border-radius: 4px; border: none; outline: none; background: white; cursor: pointer;">
+                            <option value="Bar & Drinks">Bar & Drinks</option>
+                            <option value="Dining/Culinaria">Dining / Culinaria</option>
+                            <option value="Camping">Camping</option>
+                            <option value="Group Events">Group Events</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px;">Email Address</label>
+                        <input type="email" id="form-email" placeholder="Enter your email" required style="width: 100%; padding: 1rem; border-radius: 4px; border: none; outline: none;">
+                    </div>
+                    <div class="form-group">
+                        <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px;">Phone Number</label>
+                        <input type="tel" id="form-phone" placeholder="Enter your phone" required style="width: 100%; padding: 1rem; border-radius: 4px; border: none; outline: none;">
+                    </div>
+                    <div class="form-group" style="grid-column: span 2;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px;">Your Message</label>
+                        <textarea id="form-message" rows="4" placeholder="How can we help you?" required style="width: 100%; padding: 1rem; border-radius: 4px; border: none; outline: none; resize: none;"></textarea>
+                    </div>
+                    <div style="grid-column: span 2; text-align: center; margin-top: 1rem;">
+                        <button type="submit" class="cta-btn" style="background: var(--accent); color: white; border: none; cursor: pointer; width: 100%;">Send via WhatsApp</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <span class="section-subtitle" style="color: var(--accent);">Visit Us</span>
+            <h2 class="section-title" data-reveal style="color: white;">Contact Details</h2>
+            <div class="contact-container" style="display: block; text-align: center; max-width: 600px; margin: 0 auto;">
+                <div class="contact-info" data-reveal>
+                    <div class="info-item">
+                        <h3 style="color: rgba(255,255,255,0.6);">Location</h3>
+                        <p id="contact-address" style="color: white;"></p>
+                        <a id="contact-map" href="#" target="_blank" style="color: var(--accent); text-decoration: none; font-size: 0.9rem; margin-top: 0.5rem; display: inline-block;">
+                            <i class="fas fa-map-marker-alt"></i> View on Google Maps
+                        </a>
+                    </div>
+                    <div class="info-item">
+                        <h3 style="color: rgba(255,255,255,0.6);">Contact</h3>
+                        <p id="contact-phone" style="color: white;"></p>
+                        <p id="contact-email" style="font-size: 1rem; color: rgba(255,255,255,0.8);"></p>
+                    </div>
+                    <div class="info-item">
+                        <h3 style="color: rgba(255,255,255,0.6);">Payments</h3>
+                        <p style="color: white; font-size: 1.2rem;">Visa, Mastercard, NFC Mobile</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo" style="margin-bottom: 2rem; display: block;"><img src="logo.png" alt="CAMP WISDOM" style="height: 60px;"></a>
+                <p>The premier destination in Lilongwe for authentic Malawian hospitality, premium brews, and tranquil camping experiences.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Stay Connected</h3>
+                <p id="footer-address">Along Bunda Road,<br>Lilongwe, Malawi</p>
+                <p id="footer-phone" style="margin-top: 1rem;">+265 999 966 258 / 0888 678 901</p>
+                <p id="footer-email" style="margin-top: 1rem;">wisdom@cocom.mw</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 CAMP WISDOM. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

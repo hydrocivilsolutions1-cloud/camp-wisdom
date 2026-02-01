@@ -1,0 +1,85 @@
+{
+  "business": {
+    "name": "CAMP WISDOM",
+    "type": "Bar & Camp",
+    "location": "Along Bunda Road, Lilongwe, Malawi",
+    "slogan": "Authentic Hospitality. Unforgettable Moments.",
+    "cta": "Explore the Camp",
+    "contact": {
+      "address": "Lilongwe, Malawi",
+      "phone": "265 999 966 258 / 0888 678 901",
+      "email": "contact@campwisdom.mw / wisdom@concom.mw",
+      "mapLink": "https://share.google/g2lUFEvv5h00j0KmD"
+    }
+  },
+  "about": {
+    "title": "A Legacy of Wisdom",
+    "description": "Nestled along the historic Bunda Road, CAMP WISDOM is more than just a destination; it's a sanctuary where Malawian tradition meets modern comfort. From our freshly harvested orchard fruits to our tranquil garden spaces, we provide an unparalleled escape. Founded on the principles of community and excellence, we ensure every guest finds their own piece of wisdom in our vibrant social spaces."
+  },
+  "services": [
+    { "title": "Garden Lounges", "desc": "Immerse yourself in our meticulously maintained outdoor spaces, designed for relaxation and social gatherings under the Malawian sky.", "image": "7.jpg" },
+    { "title": "Curated Brews", "desc": "Discover a sophisticated selection of local artisanal beers and international premium spirits, served at the perfect temperature.", "image": "5.jpg" },
+    { "title": "Culinaria", "desc": "From authentic local delicacies to international favorites, our kitchen celebrates the rich flavors of the region with a modern twist.", "image": "s.jpg" },
+    { "title": "Elite Camping", "desc": "Experience nature without compromise. Our secure camping grounds offer modern amenities for the discerning outdoor enthusiast.", "image": "2.jpg" },
+    { "title": "Premium Car Wash", "desc": "Treat your vehicle to a professional cleaning while you relax. Our premium car wash service ensures your car looks as good as you feel.", "image": "cw.jpeg" }
+  ],
+  "testimonials": [
+    { "text": "The atmosphere at Camp Wisdom is unmatched. It's the perfect blend of local culture and high-end service. A must-visit in Lilongwe.", "author": "Sarah J.", "role": "International Traveler" },
+    { "text": "Best beer selection in the city and the staff is incredibly professional. I've hosted several group events here and they never disappoint.", "author": "Mark T.", "role": "Local Entrepreneur" },
+    { "text": "A beautiful, secure, and peaceful spot. The attention to detail in the garden and service is world-class.", "author": "Elena R.", "role": "Travel Blogger" }
+  ],
+  "amenities": [
+    { "label": "Executive Bar", "image": "4.jpg" },
+    { "label": "Pristine Facilities", "image": "8.jpg" },
+    { "label": "24/7 Security", "image": "9.jpg" },
+    { "label": "Global Payments", "image": "6.jpg" }
+  ],
+  "whyChooseUs": [
+    { "title": "Global Standards", "desc": "We pride ourselves on maintaining international service standards while preserving our authentic Malawian soul.", "image": "2.jpg" },
+    { "title": "Exclusive Privacy", "desc": "Our spacious grounds are designed to offer intimate spaces even during our most vibrant events.", "image": "7.jpg" },
+    { "title": "Prime Location", "desc": "Perfectly situated on Bunda Road, offering easy access while providing a peaceful escape from the city bustle.", "image": "3.jpg" }
+  ],
+  "gallery": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg",
+    "8.jpg",
+    "9.jpg"
+  ],
+  "campView": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg",
+    "8.jpg",
+    "9.jpg",
+    "21.jpeg",
+    "22.jpg",
+    "23.jpg",
+    "24.jpg",
+    "25.jpeg",
+    "26.jpeg",
+    "a.jpg",
+    "b (1).jpg",
+    "b (2).jpg",
+    "cw.jpeg",
+    "jk.jpg",
+    "n.jpg",
+    "s.jpg"
+  ],
+  "culinaria": [
+    { "image": "a.jpg", "title": "Signature Grill", "desc": "Perfectly seasoned meats grilled over open flames for that authentic smoky flavor." },
+    { "image": "b.jpg", "title": "Traditional Platter", "desc": "A celebration of Malawian heritage with locally sourced ingredients and time-honored recipes." },
+    { "image": "c.jpg", "title": "Garden Fresh Salads", "desc": "Crisp, vibrant vegetables harvested from our own orchard and local farmers." },
+    { "image": "d.jpg", "title": "Artisanal Sides", "desc": "Carefully crafted accompaniments that perfectly balance every main course." },
+    { "image": "e.jpg", "title": "Premium Brews", "desc": "A selection of fine drinks to complement your dining experience in the garden." },
+    { "image": "f.jpg", "title": "Chef's Special", "desc": "Our rotating specialty dish, showcasing the best seasonal flavors Lilongwe has to offer." }
+  ]
+}
